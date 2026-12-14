@@ -1,0 +1,56 @@
+DAY FIVE NOTES: 
+
+### CYBER THREAT INTELLIGENCE ###
+
+- Threat Hunters: hunt and gather info on any threats that may want to cause harm 
+
+3 Sub Categories: 
+
+1) Operational threat intelligence: Zoomed in, including tool, techniques and procedures to find out who and how threats are planning to attack the company 
+
+2) Tactical Threat Intelligence: Broader, more generally how are other companies being targeted in our sector, What are the common methods, usually shared by other companies in the sector 
+
+3) Strategic threat intelligence: wider view, changes in the threat landscape in the entire world. National and International threats. 
+
+
+- Threats 
+- Exploits 
+- Vulnerabilities 
+
+Vulnerability: CVE-2026-136716
+
+Threat Intelligence Lifecycle: Data -> Information -> Intelligence
+
+https://www.youtube.com/watch?v=B2wRbotog-Y
+
+1. Direction 
+   - What is the direction of the business. New markets or products etc. 
+
+2. Collection
+   - Gathering data 
+ 
+3. Processing 
+   - Take the raw data and process it to be usable information (relevant info) and then intelligence (potential attacks on org) 
+   
+4. Analysis 
+   - Analyse info to create actionable intelligence 
+
+5. Dissemination 
+   - Give decision makers intelligence so they can make decisions on risk
+
+   -Making sure the correct people are informed early enough to act 
+
+6. Feedback
+   - Review the lifecycle after each time the exercise is completed. Cost, time, resource etc  
+   
+- Indicator of compromise (IoCs): forensic data such as unusual activities with files, network traffic, mobile device profile change, etc 
+
+- Deep Web: Pages unable to index by search engines. Behind authentication walls
+
+- Dark Web: 
+
+https://www.youtube.com/watch?v=L33RP5gbxgY
+
+  - TOR, needs to be open source otherwise it wouldn't be anonymous. Hiding in a crowd. 
+  - onion addresses 
+  - silk road quickly replaced after shutdown in 2013 (illegal marketplace) 

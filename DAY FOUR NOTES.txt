@@ -1,0 +1,90 @@
+DAY FOUR NOTES: 
+
+THREAT MODEL: Cyber Kill Chain
+
+https://www.youtube.com/watch?v=19hw_CHO0X8
+
+1) Reconnaissance
+  - Scan
+  - Info
+  - Devices
+  - Systems
+  - Employees 
+  - Services 
+  
+2) Weaponisation 
+   - Tools 
+   - Scripts 
+   - Payloads 
+   - Preparation phase 
+   
+3) Delivery 
+   - Send payload
+   - Email Phishing 
+   - USB 
+   - Social Media Messages Phishing 
+   - Send payload direct to targets system 
+   
+4) Exploitation 
+   - Execute the weapon gaining access 
+   
+5) Installation 
+   - Install Malware 
+   
+6) Command & Control
+   - Persistence 
+   - Increase admin rights 
+   
+7) Actions on Objectives 
+   - Ransom
+   - Steal info/data 
+   - Disrupt systems 
+   
+   
+### STRIVE BANK EXAMPLE TASK ###
+
+Phase 1 Recon: 
+
+- OSINT: open source intelligence  
+- Online & Offline (site visits) 
+- Google Dorking 
+- Shodan 
+- Usually takes 6-12 months on average 
+
+Phase 2 Weaponisation: 
+
+- Develop, create or acquire malware 
+
+Phase 3 Delivery: 
+
+- Time for transmission of payload  
+- Attack is launched 
+
+Phase 4 Exploitation: 
+
+- Something has happened e.g. click phising link or plug in USB 
+- The payload runs 
+
+Phase 5 Installation: 
+
+- Create a back door
+- Malware if fully installed 
+- Find additional weaknesses 
+- Wipe traces they were in the system by deleting metadata, modifying critical info 
+
+Phase 6 Command and Control: 
+
+- Persistent access e.g. remote control of an employee account 
+
+Phase 7 Action: 
+
+- Completing their objectives e.g. ransom, steal data, delete data etc 
+
+
+SPEAR FISHING = Targeting a specific individual rather than scatter gun approach. Usually new starters and/or Top Directors are targeted. 
+
+
+### SELF STUDY NOTES ### 
+
+-Security by Design (sbD) - systems built with security in mind 
+- NCSC have set 5 principles of sbD 

@@ -1,0 +1,43 @@
+DAY SEVEN NOTES: 
+
+### Social Engineering ### 
+
+- Makes up an element of most attacks
+- Password policy: force 12 characters with numbers and specials 
+
+SOCIAL ENGINEERING: 
+
+Exploits on users of target technology 
+- phishing most common 
+- Physical breaches (impersonation of personel to gain access) 
+- Pretexting
+- Smishing: Text messages 
+- Vishing: Phone calls 
+
+10 Types of Social Engineering: 
+
+1) Scareware
+2) email hacking: e.g. fake p/w reset, HMRC tax refunds etc 
+3) Access Tailgating: Follows you inside a building to gain unauthorised access 
+4) Phishing: email, sms (smishing), voice (vishing) 
+5) DNS Spoofing: Attackers change DNS settings so the user ends up on the malicious website. 
+6) Baiting: Tempting offers, to good to be true, when downloaded (physical or digital) malware 
+7) Physical breaches: Breaking in, stolen devices, dumpster diving, unattended devices accessed
+8) Pretexting: Using a story/ pretext, believable story that could be legitimate. E.g fake IT department calls employee saying a p/w reset is needed for an update, you give them the 2FA code
+9) Watering hole attacks: An attacker compromises a known website, via redirects, deceptive downloads, visit recording for blackmail, preload it with malware 
+10) Quid pro quo: Favour for Favour. CS offers free checkup for access. 
+
+### OSINT used in Social Engineering ###
+
+- Craft realistic social engineering campaigns, personalised attacks. 
+
+Google Dorking: 
+
+- Filtering to something specific  
+- Google search opporators
+site: 
+inurl: 
+intext: (all text on webpages) 
+intitle: (titles of webpages searched)  
+filetype: e.g. "James Elsey" filetype:pdf OR filetype:txt 
+

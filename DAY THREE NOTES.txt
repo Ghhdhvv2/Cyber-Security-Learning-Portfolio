@@ -1,0 +1,32 @@
+DAY THREE NOTES: 
+
+- Shows worth watching: 
+  - Mr.Robot 
+  - Leave the World Behind 
+  - LinusTechTips (YouTube)
+
+- It's hard, the road to a cyber security role from teenage Skiddies  is a long one. Quick and easy money in school will likely be more attractive. So not sure how punishment and nuturing can be balanced
+
+- Sectors under threat from attack: 
+  1) Finance 
+  2) Healthcare 
+  3) Education 
+  4) Retail 
+  5) Government
+  6) manufacturing 
+  7) Utilities 
+  8) Transport 
+  
+  Group Task: 
+  
+  ###########################################################################################
+  - Cost of stopping manufacturing 
+  - Two main issues: delays to deliveries and reduction in production capacity 
+  - Reliance on needing to be online 
+  - IP losses 
+  - Customer PII & reputation loss 
+  - Supply Chain old tech as they are brought onto the network causing weaknesses. 
+  - Lots of small suppliers hard to manage risk 
+  - 30% of manufacturers have experienced incidents 
+  - Jaguar & Land Rover biggest case in the UK and effected 5000 supply chain and downstream partners
+#############################################################################################  

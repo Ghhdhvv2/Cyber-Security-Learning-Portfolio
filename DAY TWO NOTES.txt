@@ -1,0 +1,39 @@
+DAY TWO NOTES:
+
+UNIT 1 UNDERSTANDING CYBER SECURITY PRINCIPLES: 
+
+- WannaCry: 
+   - Crypto Ransomware worm attack 
+   - Targeted Windows Computers still running Windows XP in 2017
+   - Script Kiddies (Skiddies) 
+   
+- 6 CS concepts: 
+   1) Vulnerability
+   2) Threat - **who** wants to cause us harm 
+   3) Risk - probability of an attack happening 
+   4) Confidentiality ##### CIA Triad ######
+   5) Integrity       ##### CIA Triad ######
+   6) Availability    ##### CIA Triad ######
+   
+##########################TASK####################################################   
+- Room 1 Harrods, Room 2 M&S, Room 3 Jaguar and Range Rover 
+
+1. Two Attacks, one ransomware and one databreach (Bharat) 
+2. How the got in attack 1 (Richard)
+3. Carried out by the scattered spyware ransom group and dragon force group in May (Jim)
+4. First attack £300 Mil profit lost, no payments made by harrods (Clive)
+5. Suspects, 17M, x2 19M, 20F - two were named due to another case and pled guilty on June 22 2026 being sentenced to 5 1/2 years (James) 
+
+######################################################################################
+
+- RaaS - Groups who find, and sell ransomware/ malware. Building exploits not deploying them. 
+- (PII) Personally Identifiable Information 
+
+### AFTERNOON TASK ###
+
+Questions: 
+
+2.1
+1.1
+1.2
+1.3

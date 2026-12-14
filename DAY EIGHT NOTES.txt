@@ -1,0 +1,42 @@
+DAY EIGHT NOTES: 
+
+UNIT 3: CYBER SECURITY TESTING, VULNERABILITIES AND CONTROLS
+
+### Different types of testing ### 
+
+- Things fall out of date extremely quickly 
+
+1) Vulnerability Testing/Scanning: 
+- Regularly reviewing defences, automated scans, ranked 1-5 severity levels 
+- Severity matrix = find a problem, work with AI to assign it a score. 1 (very low) 5 (Critical)
+- Not just vulnerabilities but bugs can also be found 
+- Shodan: 
+  - Can find any device connected to the internet 
+  - version: , default password , country: , city:, os: , "name"DB , iot (smart devices) http.title:"hacked" , pclp1 (printers) 
+
+2) Social Engineering Testing:
+   - Testing as 95%-98% of attacks have social engineering involvement, to test weaknesses. 
+   
+3) Pen testing: 
+   - Using the same strategies as bad actors to find vulnerabilities 
+   - Test network defences 
+   - Discover Vulnerabilities 
+   - test the feasibility of attacks 
+
+4) Red Teams
+
+- SMEs are more likely to have weaker defences, making them easy targets 
+- SMEs make up 99.9% of businesses in the UK 
+
+Mitigations following cyber security testing: 
+
+- Stop the attack before it starts, patch vulnerabilities, update OS & Software updates, Patch management plan 
+- Escalation process: report & escalate issues quickly to critical decision makers. Incident Response Plan (IRP) 
+- UAC: user access control to limit attack surface 
+- Retest: any change to a system or network runs the risk of creating new vulnerabilities. 
+
+## Many pen testers have a policy of retesting usually 30 days after changes are made. This is called remediation verification testing
+
+Remediation 
+1) Has the vulnerability been fixed and tested? If so priority reduced or closed 
+2) Does the Org understand the fix that has been applied, and has the fix really been effective? 

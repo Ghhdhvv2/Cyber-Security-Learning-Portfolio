@@ -1,0 +1,86 @@
+DAY SIX NOTES: 
+
+- OSINT: Any public information found on an individual(s). Usually text based but any type of media. 
+
+
+### Notes from Video ###
+https://www.youtube.com/watch?v=X0VtC_Q6NrY
+
+- Name 
+- Phone 
+- email 
+- maiden 
+- dob 
+- parents address 
+
+#######################
+
+- Quid pro quo 
+
+### What I could find on myself ###
+- Name
+- Place of work 
+- Interactions with colleagues 
+- University including degree and grade 
+- Profile Photo 
+- Uni Graduation Brochure - so everyone in my graduation class  
+###############################################################
+
+ISSUES WITH OSINT
+
+LEGALITY: Legal to access, analyse and distribute. Watch out for misleading or malicious data. 
+
+ETHICALLY: Use OSINT for legitimate purposes. Not used to exploit, harass, ostracise or harm others. 
+
+PRIVACY: Pulling together a detailed profile on someone, even if all data is collected by OSINT, that profile can be considered a privacy breach. 
+
+
+UNRELIABLE OSINT: 
+
+False Positive: Cyber prof led to believe there is a threat when there is not. Waste of resources. 
+
+False Negative: Led to believe there isn't a threat or the threat is low. 
+
+### MALWARE ###
+Catch all phrase for all software intended to harm your computer 
+
+Worms: Replicate functional copies. Do not need a host file unlike a Virus. 
+
+Trojans: A harmful piece of software presented as legitimate. Do not reproduce, must be spread by user interaction. 
+
+Virus: A virus attaches itself to a legitimate file or program, such as an executable, a document macro or a boot sector. It only runs when that host is run. Spreading of an infected host file. A virus infects various files and systems. Once it runs on the pc the file will run and carry out the attack. 
+
+Ransomware: Encrypts all files on devices and a ransom is demanded. OR steal data and leak a small portion to pressure big companies  Usually start via a trojan attack. Sometimes delayed to gather information to know what they can actually get from the target. 
+
+Spyware: Used to check on/monitor computer activity, e.g. keyloggers. Easily removed by finding the malicious code removing before it is executed. 
+
+Hybrid: 
+
+- A mix of multiple strategies 
+- Rootkits aim to modify the underlying OS and hide from anti-malware programs.
+- Ransom x Worm attack adding computers to a malicious network called a botnet. Used for DDoS attacks etc 
+
+
+### NOT PETYA ### 
+https://www.youtube.com/watch?v=KUKeZuIU74Y
+
+- 80% of cases were in Ukraine for the first 24hr
+- Petya was a 2016 Malware attack
+- NotPetya cost around $10 Billion 
+- Eternal Blue exploit used -> SMB exploit
+- Mimicats - find passwords in RAM 
+- No key included so no files could be unencrypted even if they paid. 
+- Mersk had no backups (global shipping company) and was completely taken down. Luckily one of their data centre's had a power cut at the time so they were able to retrieve the data from there. 
+
+Effects on Malware: 
+- Unexpected pop-up windows 
+- Random Sounds: computers programmed to respond with a warning beep even if an error message pops up 
+- Unexplained file or folder changes or missing data 
+- slow operation: some attacks can take up power and memory slowing the devices down
+- Random connections to unknown websites especially international e.g. .ru (Russia) 
+- Inability to download antivirus programs or updates 
+- Spam sent from your email address or social media as people are more likely to click a message from someone you know 
+- Chernobyl virus 1998: installed itself on windows 95 computers, causing massive data corruption overwriting critical info, in some cases destroying the system BIOS
+- Stuxnet 2010 
+- Christmas Virus 1985: IBM mainframe attack showing a xmas message but it accidentally crashed key servers
+- Mirai worm 
